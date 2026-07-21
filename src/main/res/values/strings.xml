@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dibujos</string>
+    <string name="title_activity_circle_collision_screen">CircleCollisionScreen</string>
+</resources>

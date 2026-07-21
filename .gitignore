@@ -1,0 +1,31 @@
+/build
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Configuración local
+local.properties
+
+# Native builds
+.externalNativeBuild/
+.cxx/
+
+# Firmas y secretos
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Capturas
+captures/
+
+src/androidTest/*
+src/test/*

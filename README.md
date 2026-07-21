@@ -10,6 +10,6 @@ position += velocity * deltaTime
     <img
       src="./docs/videos/colisionSencilla.gif"
       alt="Colisión entre círculos"
-      width="300"
+      width="150"
     />
 </p>
